@@ -1,2 +1,2 @@
 [global]
-source = ["./binds.toml"]
+source = ["./binds.toml", "./peripherials.toml"]
