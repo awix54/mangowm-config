@@ -1,0 +1,56 @@
+[bind.default]
+"super+r" = reload_config
+"ctrl+super+return" = "spawn,rofi -show drun"
+"super+return" = "spawn,alacritty"
+"super+l" = quit
+"super+q" = killclient
+
+# window focus
+"super+left" = "focusdir,left"
+"super+right" = "focusdir,right"
+"super+up" = "focusdir,up"
+"super+down" = "focusdir,down"
+
+# moving windows
+"ctrl+super+left" = "move_client,left"
+"ctrl+super+right" = "move_client,right"
+"ctrl+super+up" = "move_client,up"
+"ctrl+super+down" = "move_client,down"
+
+# window status
+"super+t" = togglefloating
+"super+f" = togglemaximizescreen
+"super+shift+f" = togglefullscreen
+"super+o" = "toggleworkspaceoverview,all"
+"super+tab" = "overcircle,next"
+
+# switch layout
+"super+n" = switch_layout
+
+# tag switch
+"super+1" = "view,1,0"
+"super+2" = "view,2,0"
+"super+3" = "view,3,0"
+"super+4" = "view,4,0"
+"super+5" = "view,5,0"
+"super+6" = "view,6,0"
+"super+7" = "view,7,0"
+"super+8" = "view,8,0"
+"super+9" = "view,9,0"
+
+# move window to tag
+"super+alt+1" = "tag,1,0"
+"super+alt+2" = "tag,2,0"
+"super+alt+3" = "tag,3,0"
+"super+alt+4" = "tag,4,0"
+"super+alt+5" = "tag,5,0"
+"super+alt+6" = "tag,6,0"
+"super+alt+7" = "tag,7,0"
+"super+alt+8" = "tag,8,0"
+"super+alt+9" = "tag,9,0"
+
+# resize window
+"super+plus" = "resizewin,+200,+0"
+"super+minus" = "resizewin,-200,+0"
+"super+shift+plus" = "resizewin,+0,+200"
+"super+shift+minus" = "resizewin,+0,-200"
