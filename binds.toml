@@ -1,9 +1,12 @@
 [bind.default]
 "super+r" = reload_config
-"ctrl+super+return" = "spawn,rofi -show drun"
-"super+return" = "spawn,alacritty"
 "super+l" = quit
 "super+q" = killclient
+
+# spawn app
+"ctrl+super+return" = "spawn,rofi -show drun"
+"super+return" = "spawn,alacritty"
+"super+e" = "spawn,nautilus"
 
 # window focus
 "super+left" = "focusdir,left"
