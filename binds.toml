@@ -3,6 +3,15 @@
 "super+l" = quit
 "super+q" = killclient
 
+"XF86MonBrightnessUp" = "spawn,brightnessctl s +5%"
+"XF86MonBrightnessDown" = "spawn,brightnessctl s 5%-"
+"XF86AudioRaiseVolume" = "spawn,wpctl set-volume @DEFAULT_SINK@ 5%+"
+"XF86AudioLowerVolume" = "spawn,wpctl set-volume @DEFAULT_SINK@ 5%-"
+"XF86AudioMute" = "spawn,wpctl set-mute @DEFAULT_SINK@ toggle"
+"XF86AudioMicMute" = "spawn,wpctl set-mute @DEFAULT_SOURCE@ toggle"
+
+"none+Print" = "spawn,grim $(xdg-user-dir PICTURES)/screenshot-$(date +%Y%m%d-%H%M%S).png"
+
 # spawn app
 "ctrl+super+return" = "spawn,rofi -show drun"
 "super+return" = "spawn,alacritty"
