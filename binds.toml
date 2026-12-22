@@ -10,7 +10,8 @@
 "XF86AudioMute" = "spawn,wpctl set-mute @DEFAULT_SINK@ toggle"
 "XF86AudioMicMute" = "spawn,wpctl set-mute @DEFAULT_SOURCE@ toggle"
 
-"none+Print" = "spawn,grim $(xdg-user-dir PICTURES)/screenshot-$(date +%Y%m%d-%H%M%S).png"
+"none+Print" = "spawn_shell,dir=$(xdg-user-dir PICTURES)/Screenshots; file=\"$dir/screenshot-$(date +%Y%m%d-%H%M%S).png\"; grim \"$file\" && wl-copy < \"$file\""
+"shift+Print" = "spawn_shell,dir=$(xdg-user-dir PICTURES)/Screenshots; file=\"$dir/screenshot-$(date +%Y%m%d-%H%M%S).png\"; geometry=$(slurp -d) && [ -n \"$geometry\" ] && grim -g \"$geometry\" \"$file\" && wl-copy < \"$file\""
 
 # spawn app
 "ctrl+super+return" = "spawn,$appLauncher"
