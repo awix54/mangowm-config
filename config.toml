@@ -1,2 +1,11 @@
+[var]
+appLauncher = "rofi -show drun"
+terminal = "alacritty"
+fileManager = "nautilus"
+
 [global]
 source = ["./binds.toml", "./peripherials.toml"]
+
+[[rule.tag_rule]]
+id = *
+layout_name = "scroller"

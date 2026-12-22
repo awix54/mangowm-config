@@ -13,9 +13,9 @@
 "none+Print" = "spawn,grim $(xdg-user-dir PICTURES)/screenshot-$(date +%Y%m%d-%H%M%S).png"
 
 # spawn app
-"ctrl+super+return" = "spawn,rofi -show drun"
-"super+return" = "spawn,alacritty"
-"super+e" = "spawn,nautilus"
+"ctrl+super+return" = "spawn,$appLauncher"
+"super+return" = "spawn,$terminal"
+"super+e" = "spawn,$fileManager"
 
 # window focus
 "super+left" = "focusdir,left"
