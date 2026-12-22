@@ -35,6 +35,7 @@
 "super+shift+f" = togglefullscreen
 "super+o" = "toggleworkspaceoverview,all"
 "super+tab" = "overcircle,next"
+"super+shift+tab" = "overcircle,prev"
 
 # switch layout
 "super+n" = switch_layout

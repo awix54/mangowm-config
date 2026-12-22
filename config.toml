@@ -4,7 +4,7 @@ terminal = "alacritty"
 fileManager = "nautilus"
 
 [global]
-source = ["./binds.toml", "./peripherials.toml"]
+source = ["./binds.toml", "./peripherials.toml", "./monitors.toml"]
 
 [[rule.tag_rule]]
 id = *
