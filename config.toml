@@ -6,6 +6,7 @@ fileManager = "nautilus"
 [global]
 source = ["./binds.toml", "./peripherials.toml", "./monitors.toml", "./theme.toml"]
 sloppy_focus = 0
+exec_once = mangobar
 
 [[rule.tag_rule]]
 id = *
